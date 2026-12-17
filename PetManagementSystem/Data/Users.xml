@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Users>
+  <User>
+    <UserID>USR001</UserID>
+    <Username>admin</Username>
+    <PasswordHash>67D4587A02A7639BF5310FE9C6C37E933B028503A20290D192D593232028C91C</PasswordHash>
+    <DisplayName>Quản trị viên</DisplayName>
+    <Role>Admin</Role>
+    <CustomerID />
+    <IsActive>true</IsActive>
+  </User>
+  <User>
+    <UserID>USR002</UserID>
+    <Username>staff</Username>
+    <PasswordHash>05DD4A1376A72D9A5E0FAD32000F7E61651A5CEF5C9C9A0C3816C7443DAFBF6F</PasswordHash>
+    <DisplayName>Nhân viên PawCare</DisplayName>
+    <Role>Staff</Role>
+    <CustomerID />
+    <IsActive>true</IsActive>
+  </User>
+  <User>
+    <UserID>USR003</UserID>
+    <Username>0901234567</Username>
+    <PasswordHash>6F9AF26F62F7568BEE1E6F849594547A8CFDF904496FAB19CDEE7192A2C2B538</PasswordHash>
+    <DisplayName>Nguyễn Minh Anh</DisplayName>
+    <Role>Customer</Role>
+    <CustomerID>CUS001</CustomerID>
+    <IsActive>true</IsActive>
+  </User>
+</Users>

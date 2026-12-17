@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Customers>
+	<Customer>
+		<CustomerID>CUS001</CustomerID>
+		<FullName>Nguyễn Minh Anh</FullName>
+		<Phone>0901234567</Phone>
+		<Address>Quận 3, Thành phố Hồ Chí Minh</Address>
+		<Email>minhanh@example.com</Email>
+	</Customer>
+</Customers>

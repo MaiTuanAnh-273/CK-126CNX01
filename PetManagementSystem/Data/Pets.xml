@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Pets>
+	<Pet>
+		<PetID>PET001</PetID>
+		<PetName>Bông</PetName>
+		<Species>Chó</Species>
+		<Breed>Poodle</Breed>
+		<Age>8</Age>
+		<Gender>Cái</Gender>
+		<Weight>3.2</Weight>
+		<Price>6500000</Price>
+		<Status>Sẵn sàng</Status>
+		<ImagePath>pet001.jpg</ImagePath>
+		<CustomerID />
+	</Pet>
+	<Pet>
+		<PetID>PET002</PetID>
+		<PetName>Đốm</PetName>
+		<Species>Chó</Species>
+		<Breed>Corgi</Breed>
+		<Age>5</Age>
+		<Gender>Đực</Gender>
+		<Weight>5.8</Weight>
+		<Price>8500000</Price>
+		<Status>Sẵn sàng</Status>
+		<ImagePath>pet002.jpg</ImagePath>
+		<CustomerID />
+	</Pet>
+	<Pet>
+		<PetID>PET003</PetID>
+		<PetName>Miu</PetName>
+		<Species>Mèo</Species>
+		<Breed>Mèo Anh lông ngắn</Breed>
+		<Age>10</Age>
+		<Gender>Cái</Gender>
+		<Weight>4.1</Weight>
+		<Price>7200000</Price>
+		<Status>Đã bán</Status>
+		<ImagePath>pet003.jpg</ImagePath>
+		<CustomerID>CUS001</CustomerID>
+	</Pet>
+	<Pet>
+		<PetID>PET004</PetID>
+		<PetName>Nâu</PetName>
+		<Species>Hamster</Species>
+		<Breed>Bear</Breed>
+		<Age>3</Age>
+		<Gender>Đực</Gender>
+		<Weight>0.15</Weight>
+		<Price>350000</Price>
+		<Status>Sẵn sàng</Status>
+		<ImagePath>pet004.jpg</ImagePath>
+		<CustomerID />
+	</Pet>
+	<Pet>
+		<PetID>PET005</PetID>
+		<PetName>Mun</PetName>
+		<Species>Mèo</Species>
+		<Breed>Mèo ta</Breed>
+		<Age>14</Age>
+		<Gender>Đực</Gender>
+		<Weight>3.7</Weight>
+		<Price>1200000</Price>
+		<Status>Đang điều trị</Status>
+		<ImagePath>pet005.jpg</ImagePath>
+		<CustomerID />
+	</Pet>
+</Pets>
